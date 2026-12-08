@@ -33,7 +33,7 @@ const HackerBtn = ({ label }: { label: string }) => {
   }, [label]);
 
   return (
-    <a href="/ZainEjaz_Web & Mobile App Developer.pdf" target="_blank">
+    <a href="/Zain_Ejaz_Full_Stack_Developer.pdf" target="_blank">
       <Button
         size={"lg"}
         className="text-base px-5 py-6"
